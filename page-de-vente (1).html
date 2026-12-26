@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pack Première Saison — Karting de compétition en France</title>
+<meta name="description" content="Ta première saison de karting de compétition en France, sans les erreurs qui coûtent cher — par un pilote Senior de 16 ans qui vient de la vivre.">
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #05070f;
+    color: #eef2ff;
+    line-height: 1.55;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 20px 16px 48px; }
+  .kicker {
+    letter-spacing: .22em;
+    font-size: 12px;
+    color: #60a5fa;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+  h1 { font-size: 34px; line-height: 1.12; margin: 12px 0 14px; }
+  h1 .blue { color: #60a5fa; text-shadow: 0 0 18px rgba(37,99,235,.8); }
+  h1 .red { color: #ef4444; text-shadow: 0 0 18px rgba(239,68,68,.7); }
+  h2 { font-size: 24px; line-height: 1.2; margin: 0 0 12px; color: #93c5fd; }
+  h3 { font-size: 18px; margin: 0 0 8px; }
+  p { margin: 0 0 12px; }
+  .sub { color: #b8c4e6; font-size: 17px; }
+  .hero {
+    padding: 32px 20px;
+    background: linear-gradient(160deg, #0a1024, #05070f 60%);
+    border: 1px solid #1e3a8a;
+    border-radius: 20px;
+    box-shadow: 0 0 32px rgba(37,99,235,.35), 0 0 18px rgba(220,38,38,.18);
+  }
+  .hero .audience {
+    margin-top: 16px;
+    padding: 12px 14px;
+    border-left: 4px solid #2563eb;
+    background: rgba(37,99,235,.10);
+    border-radius: 10px;
+    color: #c7d2fe;
+  }
+  .cta-row { display: flex; flex-direction: column; gap: 10px; margin-top: 22px; }
+  .btn {
+    display: inline-block;
+    text-align: center;
+    padding: 14px 20px;
+    border-radius: 999px;
+    border: 0;
+    font-size: 16px;
+    font-weight: 700;
+    font-family: inherit;
+  }
+  .btn-disabled {
+    background: #1e293b;
+    color: #94a3b8;
+    border: 1px solid #334155;
+    cursor: not-allowed;
+  }
+  .btn-note { font-size: 13px; color: #8b98bd; text-align: center; margin: 0; }
+  section { margin-top: 40px; }
+  .cards { display: grid; grid-template-columns: 1fr; gap: 14px; margin-top: 16px; }
+  .card {
+    padding: 18px;
+    background: rgba(255,255,255,.045);
+    border: 1px solid rgba(147,197,253,.20);
+    border-radius: 16px;
+  }
+  .card .tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: #fca5a5;
+    margin-bottom: 8px;
+  }
+  .card p { color: #b8c4e6; margin: 0; }
+  .story {
+    border-left: 4px solid #ef4444;
+    background: rgba(239,68,68,.08);
+    padding: 16px;
+    border-radius: 10px;
+    margin-top: 16px;
+  }
+  .story p:last-child { margin-bottom: 0; }
+  ul.check { list-style: none; margin: 14px 0 0; padding: 0; }
+  ul.check li {
+    padding: 10px 12px 10px 38px;
+    margin: 8px 0;
+    position: relative;
+    background: rgba(255,255,255,.045);
+    border: 1px solid rgba(147,197,253,.18);
+    border-radius: 12px;
+  }
+  ul.check li::before {
+    content: "✓";
+    position: absolute;
+    left: 13px;
+    top: 9px;
+    color: #60a5fa;
+    font-weight: 700;
+  }
+  .pricing { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 18px; }
+  .plan {
+    padding: 22px 20px;
+    border-radius: 20px;
+    border: 1px solid rgba(147,197,253,.25);
+    background: rgba(255,255,255,.04);
+    display: flex;
+    flex-direction: column;
+  }
+  .plan.featured {
+    border: 2px solid #2563eb;
+    background: linear-gradient(165deg, rgba(37,99,235,.16), rgba(239,68,68,.07) 70%, rgba(255,255,255,.03));
+    box-shadow: 0 0 28px rgba(37,99,235,.40), 0 0 16px rgba(239,68,68,.20);
+  }
+  .plan .badge {
+    align-self: flex-start;
+    background: #ef4444;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+  }
+  .plan .name { font-size: 20px; font-weight: 700; margin: 0 0 4px; }
+  .plan .for { color: #8b98bd; font-size: 14px; margin: 0 0 14px; }
+  .price { font-size: 40px; font-weight: 800; line-height: 1; margin: 0 0 4px; }
+  .price small { font-size: 15px; font-weight: 400; color: #8b98bd; }
+  .plan ul { list-style: none; margin: 16px 0 20px; padding: 0; flex: 1; }
+  .plan ul li { padding: 7px 0 7px 28px; position: relative; color: #dbe4ff; }
+  .plan ul li::before {
+    content: "✓";
+    position: absolute;
+    left: 2px;
+    color: #60a5fa;
+    font-weight: 700;
+  }
+  .plan.featured ul li::before { color: #f87171; }
+  .plan .btn { width: 100%; }
+  .anchor {
+    margin-top: 22px;
+    padding: 18px;
+    border: 1px dashed #3b82f6;
+    border-radius: 14px;
+    background: rgba(37,99,235,.08);
+    color: #c7d2fe;
+    font-size: 17px;
+  }
+  .anchor strong { color: #fff; }
+  .guarantee {
+    padding: 20px;
+    border-radius: 16px;
+    border: 1px solid rgba(147,197,253,.25);
+    background: rgba(255,255,255,.045);
+  }
+  .guarantee p:last-child { margin-bottom: 0; }
+  details {
+    margin: 10px 0;
+    border: 1px solid rgba(147,197,253,.20);
+    border-radius: 14px;
+    background: rgba(255,255,255,.04);
+    padding: 4px 16px;
+  }
+  summary {
+    cursor: pointer;
+    font-weight: 700;
+    padding: 12px 0;
+    color: #dbeafe;
+  }
+  details p { color: #b8c4e6; padding-bottom: 12px; }
+  details p:last-child { margin-bottom: 0; }
+  .final {
+    text-align: center;
+    padding: 32px 20px;
+    border-radius: 20px;
+    border: 1px solid #1e3a8a;
+    background: linear-gradient(160deg, #0a1024, #05070f 60%);
+    box-shadow: 0 0 32px rgba(37,99,235,.30), 0 0 18px rgba(220,38,38,.16);
+  }
+  .final .cta-row { max-width: 420px; margin-left: auto; margin-right: auto; }
+  footer {
+    margin-top: 40px;
+    color: #8b98bd;
+    font-size: 13px;
+    line-height: 1.6;
+    border-top: 1px solid rgba(147,197,253,.15);
+    padding-top: 18px;
+  }
+  @media (min-width: 700px) {
+    .wrap { padding: 36px 24px 64px; }
+    h1 { font-size: 46px; }
+    h2 { font-size: 28px; }
+    .hero { padding: 44px 40px; }
+    .cta-row { flex-direction: row; align-items: center; }
+    .cta-row .btn { flex: 0 0 auto; }
+    .btn-note { text-align: left; }
+    .cards { grid-template-columns: 1fr 1fr; }
+    .pricing { grid-template-columns: 1fr 1fr; align-items: stretch; }
+    .final .cta-row { flex-direction: column; align-items: stretch; }
+    .final .btn-note { text-align: center; }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <!-- ACCROCHE -->
+  <header class="hero">
+    <div class="kicker">Pack Première Saison · Karting de compétition</div>
+    <h1>Ta première saison de karting de compétition en France, <span class="red">sans les erreurs qui coûtent cher</span> — par un pilote <span class="blue">Senior de 16 ans</span> qui vient de la vivre.</h1>
+    <p class="sub">Pas un guide théorique écrit de loin : le retour d'expérience d'une vraie première saison, avec ce qui a marché, ce qui a cassé, et ce que tu peux éviter dès ta première course.</p>
+    <p class="audience"><strong>Pour qui ?</strong> Pour toi si tu débutes en compétition — et pour tes parents, qui vont vivre la saison avec toi dans le paddock, le budget et les déplacements.</p>
+    <div class="cta-row">
+      <button class="btn btn-disabled" type="button" disabled aria-disabled="true">Bientôt disponible</button>
+      <p class="btn-note">L'extrait gratuit arrive avec le lancement : tu pourras lire avant d'acheter.</p>
+    </div>
+  </header>
+
+  <!-- PREUVES RÉELLES -->
+  <section>
+    <div class="kicker">Du vécu, pas du blabla</div>
+    <h2>Ce que tu lis, je l'ai vécu sur la piste</h2>
+    <p class="sub">Aucun titre inventé, aucun podium fantôme. Voici exactement d'où vient ce pack :</p>
+    <div class="cards">
+      <article class="card">
+        <span class="tag">Kartland · Remontée</span>
+        <h3>De P11 à P4 malgré un problème d'accélérateur</h3>
+        <p>Une course où tout ne se passe pas comme prévu, et où il faut gérer le kart, la tête et les dépassements en même temps. Le chapitre expérience te raconte cette remontée de l'intérieur.</p>
+      </article>
+      <article class="card">
+        <span class="tag">Pluie · Abandon</span>
+        <h3>L'abandon qui m'a appris le plus</h3>
+        <p>Sous la pluie, le filtre à air plein d'eau a bloqué le moteur autour de 7&nbsp;000 tr/min : abandon. Un seul contrôle oublié, et la course s'arrête. C'est de là qu'est née la checklist pluie du pack.</p>
+      </article>
+      <article class="card">
+        <span class="tag">Compétition réelle</span>
+        <h3>Ligue Île-de-France &amp; Challenge Minarelli</h3>
+        <p>Je cours en Ligue Île-de-France et en Challenge Minarelli : les week-ends de course, les manches, le paddock, la mécanique entre deux sessions — c'est ce quotidien-là que le pack te prépare à vivre.</p>
+      </article>
+      <article class="card">
+        <span class="tag">Licence FFSA</span>
+        <h3>Pilote licencié FFSA, catégorie Senior</h3>
+        <p>Licence FFSA, catégorie Senior, 16 ans. Je ne suis pas un pilote national confirmé : je suis exactement à l'étape que tu t'apprêtes à franchir, avec les erreurs encore fraîches en mémoire.</p>
+      </article>
+    </div>
+    <div class="story">
+      <p><strong>Pourquoi ça compte pour toi :</strong> les erreurs de première saison ne sont presque jamais des erreurs de pilotage. Ce sont des oublis de contrôle, un mauvais achat d'occasion, un budget mal anticipé, une journée de course mal préparée. C'est précisément ce que ce pack t'aide à éviter.</p>
+    </div>
+  </section>
+
+  <!-- CE QUE TU ÉVITES -->
+  <section>
+    <div class="kicker">Le vrai coût d'une première saison</div>
+    <h2>Ce que le pack t'aide à éviter</h2>
+    <ul class="check">
+      <li>Un abandon évitable pour un contrôle oublié — comme mon filtre à air plein d'eau sous la pluie.</li>
+      <li>Un mauvais achat de kart ou de matériel d'occasion, payé plein pot faute de savoir quoi vérifier.</li>
+      <li>Un budget de saison découvert au fur et à mesure, au lieu d'être anticipé poste par poste.</li>
+      <li>Des réglages changés au hasard, sans journal de bord pour savoir ce qui a vraiment marché.</li>
+      <li>Des parents perdus dans le paddock, alors qu'ils sont ton premier soutien le jour de la course.</li>
+    </ul>
+  </section>
+
+  <!-- OFFRES -->
+  <section id="offres">
+    <div class="kicker">Deux façons de commencer</div>
+    <h2>Choisis ton palier</h2>
+    <div class="pricing">
+
+      <article class="plan">
+        <p class="name">Essentiel</p>
+        <p class="for">Le guide complet, pour bien démarrer.</p>
+        <p class="price">14,99&nbsp;€ <small>paiement unique</small></p>
+        <ul>
+          <li>Ebook complet : 21 chapitres, en PDF + HTML</li>
+          <li>Le chapitre expérience : la remontée P11 → P4 à Kartland racontée de l'intérieur</li>
+          <li>La checklist pluie imprimable, née de mon abandon</li>
+        </ul>
+        <button class="btn btn-disabled" type="button" disabled aria-disabled="true">Bientôt disponible</button>
+      </article>
+
+      <article class="plan featured">
+        <span class="badge">Le plus complet</span>
+        <p class="name">Pack Première Saison</p>
+        <p class="for">Tout l'Essentiel, plus les outils pour vivre ta saison sereinement.</p>
+        <p class="price">24,99&nbsp;€ <small>paiement unique</small></p>
+        <ul>
+          <li><strong>Tout le palier Essentiel</strong> (ebook 21 chapitres PDF + HTML, chapitre expérience, checklist pluie)</li>
+          <li>Journal de bord en tableur : setup, chronos, pneus, budget</li>
+          <li>4 checklists imprimables : avant course, pluie, achat d'occasion, fin de journée</li>
+          <li>Fiche circuit : Angerville, repères virage par virage</li>
+          <li>Fiche réglages Rotax Senior : sec / pluie</li>
+          <li>Budget réel détaillé + calculateur de saison</li>
+          <li>Chapitre spécial parents</li>
+                    <li>Mises à jour 2027 incluses</li>
+          <li>Garantie 14 jours</li>
+          <li>Extrait gratuit pour lire avant d'acheter</li>
+        </ul>
+        <button class="btn btn-disabled" type="button" disabled aria-disabled="true">Bientôt disponible</button>
+      </article>
+
+    </div>
+    <div class="anchor">
+      <strong>25&nbsp;€, c'est 10&nbsp;% d'un train de pneus Senior (~240&nbsp;€).</strong> Si ce pack t'évite un seul mauvais achat d'occasion ou un abandon évitable, il est remboursé 10 fois.
+    </div>
+  </section>
+
+  <!-- GARANTIE / EXTRAIT -->
+  <section>
+    <div class="guarantee">
+      <h2>Tu ne risques rien à essayer</h2>
+      <p><strong>L'extrait gratuit d'abord :</strong> tu lis un vrai morceau du guide avant de sortir ta carte. Si le ton et le contenu ne te parlent pas, tu n'achètes pas.</p>
+      <p><strong>La garantie 14 jours ensuite :</strong> si le Pack Première Saison ne t'apporte rien, tu demandes le remboursement sous 14 jours. Simple, sans justification à rallonge.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section>
+    <div class="kicker">Questions fréquentes</div>
+    <h2>Ce que tu te demandes sûrement</h2>
+
+    <details>
+      <summary>« Je peux trouver ça gratuit sur YouTube »</summary>
+      <p>Une partie, oui — et je te conseille de regarder des vidéos. Mais YouTube te donne des morceaux éparpillés, souvent pensés pour d'autres pays, d'autres catégories, ou des pilotes déjà confirmés. Ici, tout est rassemblé dans l'ordre d'une première saison en France : licence, budget réel, achat d'occasion, journée de course, pluie, réglages, parents. Et surtout, c'est raconté par quelqu'un qui vient de faire exactement les erreurs que tu risques de faire.</p>
+    </details>
+
+    <details>
+      <summary>« L'auteur a 16 ans »</summary>
+      <p>Oui, et c'est précisément l'intérêt. Un pilote confirmé a oublié depuis longtemps ce que c'est de débuter : les questions qu'on n'ose pas poser dans le paddock, le premier achat d'occasion, la première course sous la pluie. Moi, je viens de le vivre, en Ligue Île-de-France et en Challenge Minarelli, avec une licence FFSA en catégorie Senior. Je ne te promets pas de devenir champion : je te transmets ce que ma première saison m'a appris, erreurs comprises.</p>
+    </details>
+
+    <details>
+      <summary>« Et si ça ne me sert pas ? »</summary>
+      <p>Commence par l'extrait gratuit : tu verras tout de suite si le contenu te parle. Et si tu prends le Pack Première Saison et qu'il ne t'apporte rien, la garantie 14 jours te permet de demander le remboursement. Tu ne paies donc que si ça te sert vraiment.</p>
+    </details>
+
+    <details>
+      <summary>« C'est pour quelle catégorie ? »</summary>
+      <p>Pour les débutants en compétition, avec un focus Rotax Senior, les catégories jeunes et le niveau ligue. Si tu es déjà un pilote national confirmé, ce pack n'est pas fait pour toi : tu connais déjà tout ça. Si tu prépares ta première ou ta deuxième saison, tu es exactement le public visé.</p>
+    </details>
+
+    <details>
+      <summary>« Les parents, ça les concerne ? »</summary>
+      <p>Oui, directement. En karting, les parents sont souvent mécaniciens, chauffeurs, gestionnaires de budget et soutien moral le jour de la course. Le Pack Première Saison contient un chapitre qui leur est dédié, et le budget réel détaillé + calculateur les aide à anticiper la saison sans mauvaise surprise.</p>
+    </details>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="final">
+    <div class="kicker">Prêt pour ta première saison ?</div>
+    <h2>Évite les erreurs que j'ai déjà faites pour toi</h2>
+    <p class="sub">Le Pack Première Saison arrive bientôt, avec son extrait gratuit. Reviens très vite pour le découvrir.</p>
+    <div class="cta-row">
+      <button class="btn btn-disabled" type="button" disabled aria-disabled="true">Bientôt disponible</button>
+      <p class="btn-note">Aucun paiement n'est encore ouvert sur cette page.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Pack Première Saison — par Jacques, pilote Senior de 16 ans, licencié FFSA, en Ligue Île-de-France et Challenge Minarelli.</p>
+    <p>Informations générales et pédagogiques : elles ne remplacent ni le règlement de la compétition, ni les instructions du constructeur, ni l'avis d'un professionnel qualifié. Aucun résultat sportif n'est garanti : le pack t'aide à éviter les erreurs évitables, le reste se joue sur la piste.</p>
+  </footer>
+
+</main>
+</body>
+</html>
